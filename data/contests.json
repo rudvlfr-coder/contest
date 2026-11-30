@@ -8816,6 +8816,43 @@
   "updated_at": "2026-11-13T08:28"
  },
  {
+  "id": "2026-27e8f3",
+  "title": "Slapjam #3",
+  "official_url": "https://itch.io/jam/slapjam-ai-3",
+  "apply_url": null,
+  "organizer": "slapjam, Arashi, tommy",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-01",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/slapjam-ai-3"
+   }
+  ],
+  "created_at": "2026-11-30T12:12",
+  "updated_at": "2026-11-30T12:12"
+ },
+ {
   "id": "2026-3e34b3",
   "title": "Solovember 2026",
   "official_url": "https://itch.io/jam/solovember2026",
@@ -8960,6 +8997,43 @@
   ],
   "created_at": "2026-10-25T16:33",
   "updated_at": "2026-10-25T16:33"
+ },
+ {
+  "id": "2026-9ea538",
+  "title": "Playtest & Feedback Exchange Jam #10",
+  "official_url": "https://itch.io/jam/playtest-feedback-exchange-jam-10",
+  "apply_url": null,
+  "organizer": "One Joyful Day",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-01",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/playtest-feedback-exchange-jam-10"
+   }
+  ],
+  "created_at": "2026-11-30T12:12",
+  "updated_at": "2026-11-30T12:12"
  },
  {
   "id": "2026-bf2c91",
@@ -9859,6 +9933,43 @@
   "updated_at": "2026-11-02T08:22"
  },
  {
+  "id": "2026-cc7594",
+  "title": "7dfps 2026",
+  "official_url": "https://itch.io/jam/7dfps",
+  "apply_url": null,
+  "organizer": "ruby0x1",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-13",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/7dfps"
+   }
+  ],
+  "created_at": "2026-11-30T12:12",
+  "updated_at": "2026-11-30T12:12"
+ },
+ {
   "id": "2026-091608",
   "title": "The Eye Jam III: Folk Horror",
   "official_url": "https://itch.io/jam/the-eye-jam3",
@@ -9894,6 +10005,52 @@
   ],
   "created_at": "2026-10-29T18:38",
   "updated_at": "2026-10-29T18:38"
+ },
+ {
+  "id": "2026-354a10",
+  "title": "신용보증재단중앙회 캐릭터공모전",
+  "official_url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112609",
+  "apply_url": "https://forms.gle/EwJczaJfrEYFq38p9",
+  "organizer": "신용보증재단중앙회",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "원화",
+   "AI"
+  ],
+  "start_date": "2026-11-27",
+  "end_date": "2026-12-14",
+  "prize_text": "총상금 1천만원이하",
+  "prize_max_krw": 10000000,
+  "target_text": "제한없음,  : 대한민국 국민 누구나(개인 또는 팀) ■ 출품 한도 : 1인(팀)당 최대 3작품 ■ 작품 접수 : 2026. 11. 27.(금) ~ 12. 14.(월) ■ 결과 발표 : 2026. 12. 18.(금) (예정) ■ 출품 기준 - 기본형 : 캐릭터의 정면·측면·후면 디자인 - 응용형 ",
+  "targets": [
+   "general",
+   "elementary",
+   "middle",
+   "high",
+   "univ",
+   "grad"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261127165404_603d1891.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112609"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611270033"
+   }
+  ],
+  "created_at": "2026-11-30T12:10",
+  "updated_at": "2026-11-30T12:11"
  },
  {
   "id": "2026-ffe66e",
@@ -9967,6 +10124,43 @@
   ],
   "created_at": "2026-11-11T08:23",
   "updated_at": "2026-11-11T08:23"
+ },
+ {
+  "id": "2026-c6b4ff",
+  "title": "GameDev.tv Holiday Jam 2026",
+  "official_url": "https://itch.io/jam/gamedevtv-holiday-jam-2026",
+  "apply_url": null,
+  "organizer": "gamedevtv",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-15",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/gamedevtv-holiday-jam-2026"
+   }
+  ],
+  "created_at": "2026-11-30T12:12",
+  "updated_at": "2026-11-30T12:12"
  },
  {
   "id": "2026-ae070e",
@@ -10358,6 +10552,42 @@
   "updated_at": "2026-11-06T18:50"
  },
  {
+  "id": "2026-b74755",
+  "title": "2027 K-디카시저널 디카시 신춘문예",
+  "official_url": "https://cafe.daum.net/dicapoemjournal",
+  "apply_url": null,
+  "organizer": "K-디카시저널",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-30",
+  "prize_text": "1등 300만원 / 총상금 1천만원이하",
+  "prize_max_krw": 3000000,
+  "target_text": "제한없음,  : 신인 및 기성작가 누구나 응모 가능 ■ 모집 기간 : 2026년 12월 1일 ~ 2026년 12월 30일 ■ 지원 방법 : 디카시 5편 - 미발표 창작품에 한함 동일 작품을 타 문예지 및 공모전에 중복 투고한 경우 당선이 취소될 수 있음 ■ 활동 내용 : 새로운 인재양성 ■ 활동 ",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261125151132_0ee2ee24.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "분류 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112550"
+   }
+  ],
+  "created_at": "2026-11-30T12:11",
+  "updated_at": "2026-11-30T12:11"
+ },
+ {
   "id": "2026-0f5f18",
   "title": "한국소설신인상",
   "official_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202411010043",
@@ -10425,6 +10655,42 @@
   ],
   "created_at": "2026-10-25T16:30",
   "updated_at": "2026-10-25T16:30"
+ },
+ {
+  "id": "2026-7e90ef",
+  "title": "2027년도 제8회 미니픽션 신인상 공모",
+  "official_url": "https://cafe.daum.net/mini-fiction/SDhW/105",
+  "apply_url": null,
+  "organizer": "한국미니픽션작가회",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-11-25",
+  "end_date": "2026-12-31",
+  "prize_text": "1등 50만원 / 총상금 1천만원이하",
+  "prize_max_krw": 500000,
+  "target_text": "제한없음, 기타,  및 요건 응모 자격: 미니픽션(초단편소설) 분야에 등단하지 않은 모든 문학 창작자 - 작품 주제: 자유 - 작품 분량: 편당 A4용지 1~3매 내외(글자 크기 11pt) - 응모 편수: 미니픽션의 장르적 특성과 문학적 완성도를 갖춘 작품 2편 이상 - 제출 형식: 반드시 한글 파일로 ",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261126190631_6d0ced27.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "분류 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112542"
+   }
+  ],
+  "created_at": "2026-11-30T12:10",
+  "updated_at": "2026-11-30T12:10"
  },
  {
   "id": "2026-7ebdf8",
@@ -10501,6 +10767,43 @@
   ],
   "created_at": "2026-10-25T16:31",
   "updated_at": "2026-10-25T16:31"
+ },
+ {
+  "id": "2026-f78bbd",
+  "title": "Winter Visual Novel Jam 2026",
+  "official_url": "https://itch.io/jam/winter-vn-jam-2026",
+  "apply_url": null,
+  "organizer": "Crystal Game Works",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-31",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/winter-vn-jam-2026"
+   }
+  ],
+  "created_at": "2026-11-30T12:12",
+  "updated_at": "2026-11-30T12:12"
  },
  {
   "id": "2026-0cf819",
@@ -10650,6 +10953,48 @@
   ],
   "created_at": "2026-10-25T16:33",
   "updated_at": "2026-10-25T16:33"
+ },
+ {
+  "id": "2026-19e674",
+  "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+  "official_url": "https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05",
+  "apply_url": null,
+  "organizer": "뉴테이크",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [
+   "AI"
+  ],
+  "start_date": "2026-12-07",
+  "end_date": "2027-01-05",
+  "prize_text": "1등 현금 1,000만 원과 뉴테이크 크레딧 1,000만 원 상당 / 총상금 5,024만 원 상당",
+  "prize_max_krw": 10000000,
+  "target_text": "일반인, 대학생, 청소년, 기타,  : 만 14세 이상 개인 또는 팀 ■ 공모 일정 - 작품 접수 : 2026년 12월 7일(월) 10:00부터 2027년 1월 5일(화) 23:59까지 - 심사 : 2027년 1월 6일(수)~1월 20일(수) - 수상작 발표 : 2027년 1월 22일(금) 18:00부터 AI 영상 플랫",
+  "targets": [
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261126143746_93a6f375.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "분류 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112589"
+   }
+  ],
+  "created_at": "2026-11-30T12:10",
+  "updated_at": "2026-11-30T12:10"
  },
  {
   "id": "2026-ed9098",
@@ -10988,6 +11333,45 @@
   ],
   "created_at": "2026-10-25T16:31",
   "updated_at": "2026-10-25T16:31"
+ },
+ {
+  "id": "2026-fb3c37",
+  "title": "키위 오픈 기념 웹툰 연재 공모전 (누구나 작가가 될 수 있다)",
+  "official_url": "https://kiwiwebtoon.com",
+  "apply_url": null,
+  "organizer": "키위툴즈",
+  "categories": [
+   "웹툰",
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-11-21",
+  "end_date": "2027-02-01",
+  "prize_text": "총상금 다양한 혜택",
+  "prize_max_krw": null,
+  "target_text": "제한없음,  - 누구나 참여할 수 있어요. (키위 회원가입은 만 14세 이상) - 개인은 물론, 글 작가와 그림 작가 2인 팀도 가능해요. (팀은 대표 계정 하나로 응모) ■ 모집 기간 - 접수: 2026년 11월 21일 ~ 2027년 2월 1일 23시 59분까지 - 결과 발표: 2027년 2월 ",
+  "targets": [
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261123085601_04987734.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112499"
+   }
+  ],
+  "created_at": "2026-11-30T12:10",
+  "updated_at": "2026-11-30T12:10"
  },
  {
   "id": "2027-ad029a",
