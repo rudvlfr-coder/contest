@@ -72,7 +72,8 @@ def test_manual_contests_file(tmp_path):
                  ' "official_url": "https://comic.naver.com/notice", "poster_url": "javascript:x"},'
                  '{"title": "마감일 없는 공모전"}]}', encoding="utf-8")
     data = overrides.SheetData()
-    overrides.load_manual(data, p)
+    # 실제 운영 데이터(data/decisions.json)는 읽지 않는다 — 관리자가 저장한 내용에 따라 테스트가 깨지지 않도록
+    overrides.load_manual(data, p, decisions_path=tmp_path / "없음.json", fetch=False)
     assert len(data.additions) == 1
     c = data.additions[0]
     assert c.categories == ["웹툰"] and c.targets == ["high"] and c.organizer == "네이버웹툰"
@@ -117,9 +118,10 @@ def test_admin_manual_list_and_autofill(tmp_path, monkeypatch):
     assert any("제목이 없고" in w for w in data.warnings)
 
 
-def test_real_manual_file_is_valid():
+def test_real_manual_file_is_valid(tmp_path):
+    # 예전 방식의 config/manual_contests.json 형식만 확인 (관리자 페이지 데이터는 읽지 않음)
     data = overrides.SheetData()
-    overrides.load_manual(data, fetch=False)
+    overrides.load_manual(data, decisions_path=tmp_path / "없음.json", fetch=False)
     assert not data.warnings
     assert all(c.end_date and c.categories for c in data.additions)
 
