@@ -1,58 +1,6 @@
 [
  {
   "site": "wevity",
-  "started_at": "2026-10-30T18:37:11",
-  "listed": 79,
-  "already_seen": 78,
-  "irrelevant": 1,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-10-30T18:37:51"
- },
- {
-  "site": "contestkorea",
-  "started_at": "2026-10-30T18:37:51",
-  "listed": 279,
-  "already_seen": 272,
-  "irrelevant": 7,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-10-30T18:38:22"
- },
- {
-  "site": "mgood",
-  "started_at": "2026-10-30T18:38:22",
-  "listed": 3,
-  "already_seen": 3,
-  "irrelevant": 0,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-10-30T18:38:34"
- },
- {
-  "site": "itchio",
-  "started_at": "2026-10-30T18:38:34",
-  "listed": 46,
-  "already_seen": 44,
-  "irrelevant": 0,
-  "new": 1,
-  "merged": 1,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-10-30T18:38:45"
- },
- {
-  "site": "wevity",
   "started_at": "2026-10-31T08:19:42",
   "listed": 81,
   "already_seen": 79,
@@ -2598,5 +2546,57 @@
   "errors": [],
   "posters": 0,
   "finished_at": "2026-12-01T06:50:31"
+ },
+ {
+  "site": "wevity",
+  "started_at": "2026-12-01T20:17:19",
+  "listed": 53,
+  "already_seen": 49,
+  "irrelevant": 1,
+  "new": 3,
+  "merged": 0,
+  "needs_review": 1,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2026-12-01T20:18:04"
+ },
+ {
+  "site": "contestkorea",
+  "started_at": "2026-12-01T20:18:04",
+  "listed": 114,
+  "already_seen": 106,
+  "irrelevant": 7,
+  "new": 0,
+  "merged": 1,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2026-12-01T20:18:40"
+ },
+ {
+  "site": "mgood",
+  "started_at": "2026-12-01T20:18:40",
+  "listed": 2,
+  "already_seen": 2,
+  "irrelevant": 0,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2026-12-01T20:18:52"
+ },
+ {
+  "site": "itchio",
+  "started_at": "2026-12-01T20:18:52",
+  "listed": 26,
+  "already_seen": 26,
+  "irrelevant": 0,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2026-12-01T20:19:03"
  }
 ]

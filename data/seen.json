@@ -3366,5 +3366,53 @@
  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611270016": {
   "relevant": false,
   "title": "창업천재단, 만 25세 이하 예비 창업자 공개 오디션…최대 3억 원 투자"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112647": {
+  "relevant": true,
+  "id": "2026-a3689c"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112650": {
+  "relevant": true,
+  "id": "2027-4bbfaa"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112620": {
+  "relevant": false,
+  "title": "제2회 그린스테이지 희곡 공모전"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112619": {
+  "relevant": true,
+  "id": "2027-492554"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611240006": {
+  "relevant": false,
+  "title": "'농식품 R&D성과, 새롭게 보여줘!' 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611230006": {
+  "relevant": true,
+  "id": "2026-fb3c37"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611230005": {
+  "relevant": false,
+  "title": "Scientific Figure 학생상 과학 논문 그림 공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611270032": {
+  "relevant": false,
+  "title": "Google Gemini Tasks 우수 활용사례 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010017": {
+  "relevant": false,
+  "title": "2026 초등 국어 교과서 단원 설계 콘테스트"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611230005": {
+  "relevant": false,
+  "title": "Scientific Figure 학생상 과학 논문 그림 공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611230026": {
+  "relevant": false,
+  "title": "2026년 3차 사회연대경제 SE브릿지 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611230009": {
+  "relevant": false,
+  "title": "【한국세라믹기술원】 대국민 안전제안 공모전"
  }
 }
