@@ -3454,5 +3454,17 @@
  "https://itch.io/jam/new-games-demos-and-more": {
   "relevant": true,
   "id": "2027-ae7bc9"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112687": {
+  "relevant": true,
+  "id": "2026-f0066a"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611240018": {
+  "relevant": false,
+  "title": "내가 만난 경주, 나만의 이야기"
+ },
+ "https://itch.io/jam/public-domain-illustration-jam": {
+  "relevant": true,
+  "id": "2027-6fb2a1"
  }
 }

@@ -11565,6 +11565,43 @@
   "updated_at": "2026-12-01T20:18"
  },
  {
+  "id": "2027-6fb2a1",
+  "title": "Public Domain Illustration Pack Jam",
+  "official_url": "https://itch.io/jam/public-domain-illustration-jam",
+  "apply_url": null,
+  "organizer": "regularbird, Mark Felps",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2027-02-01",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/public-domain-illustration-jam"
+   }
+  ],
+  "created_at": "2026-12-03T02:56",
+  "updated_at": "2026-12-03T02:56"
+ },
+ {
   "id": "2027-ad029a",
   "title": "4 PAGE COMIC JAM 2027",
   "official_url": "https://itch.io/jam/4-page-comic-jam-2027",
@@ -11713,6 +11750,40 @@
   ],
   "created_at": "2026-10-25T16:33",
   "updated_at": "2026-10-25T16:33"
+ },
+ {
+  "id": "2026-f0066a",
+  "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
+  "official_url": "https://blog.boribook.com/blogs/1001",
+  "apply_url": null,
+  "organizer": "개똥이네 놀이터",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-12-01",
+  "end_date": "2027-02-26",
+  "prize_text": "1등 500만원 / 총상금 1천만원이하",
+  "prize_max_krw": 5000000,
+  "target_text": "제한없음, : 누구나(기성 작가, 신인 작가 제한 없음) ■ 원고 분량: 200자 원고지 기준 300매 안팎(12화로 나누어 써 주세요.) ■ 공모전 시상내역 - 당선작 1편, 상패와 상금 500만 원(〈개똥이네 놀이터〉 연재 고료 포함, 단행본 인세 별도) ※ 당선된 작품은 〈개똥이네 놀이터〉에",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261202174307_0cd95122.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112687"
+   }
+  ],
+  "created_at": "2026-12-03T02:55",
+  "updated_at": "2026-12-03T02:55"
  },
  {
   "id": "2027-4bbfaa",
