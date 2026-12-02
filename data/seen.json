@@ -3414,5 +3414,45 @@
  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611230009": {
   "relevant": false,
   "title": "【한국세라믹기술원】 대국민 안전제안 공모전"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112675": {
+  "relevant": true,
+  "id": "2026-4d5a0c"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112681": {
+  "relevant": false,
+  "title": "[좋은생각] 제22회 생활문예대상 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611240029": {
+  "relevant": true,
+  "id": "2026-f9a5d2"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612010033": {
+  "relevant": true,
+  "id": "2026-123b2f"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612010034": {
+  "relevant": true,
+  "id": "2026-303051"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010003": {
+  "relevant": false,
+  "title": "경운대학교 Quest Odyssey 챌린지"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612010042": {
+  "relevant": false,
+  "title": "GSEA Korea 2027 학생 창업가 국제대회 참가자 모집"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611240022": {
+  "relevant": false,
+  "title": "2027 성평등사회조성사업 정기공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611240008": {
+  "relevant": false,
+  "title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전"
+ },
+ "https://itch.io/jam/new-games-demos-and-more": {
+  "relevant": true,
+  "id": "2027-ae7bc9"
  }
 }

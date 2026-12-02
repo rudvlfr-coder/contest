@@ -9853,6 +9853,42 @@
   "updated_at": "2026-11-11T08:23"
  },
  {
+  "id": "2026-4d5a0c",
+  "title": "AI게임·아트 페스타 2026 WINTER 대학생 디지털아트 공모전 with NC AI",
+  "official_url": "https://www.xstage.co/ko/contest/af26w",
+  "apply_url": null,
+  "organizer": "AI게임·아트 페스타 조직위원회",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "AI"
+  ],
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-13",
+  "prize_text": "1등 30만원 / 총상금 1천만원이하",
+  "prize_max_krw": 300000,
+  "target_text": "대학생,  - 국내외 대학(전문대학 포함) 및 이에 준하는 교육기관(평생교육원 등)의 재학생 및 휴학생 - 교환학생 참가 가능 - 개인 또는 최대 3인 이내 팀으로 참가 가능 - 팀 참가 시 모든 팀원이 참가 자격을 충족해야 함 ■ 모집 기간 - 접수 시작: 2026년 12월 1일(화) 15:3",
+  "targets": [
+   "univ"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261202142942_8c225812.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112675"
+   }
+  ],
+  "created_at": "2026-12-02T15:21",
+  "updated_at": "2026-12-02T15:21"
+ },
+ {
   "id": "2026-555abf",
   "title": "제1회 웨이노벨 웹소설 공모전 FIRST STORY CHALLENGE 2026",
   "official_url": "https://weinovel.com/contest?about=1",
@@ -10275,6 +10311,44 @@
   "updated_at": "2026-11-05T18:47"
  },
  {
+  "id": "2026-f9a5d2",
+  "title": "2026 계양 마을굿즈 캐릭터 디자인 공모전",
+  "official_url": "http://lib.ice.go.kr/gyeyang/board/view.do?menu_idx=87&manage_idx=108&board_idx=1448596",
+  "apply_url": null,
+  "organizer": "교육협동조합 드림위버",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "원화"
+  ],
+  "start_date": "2026-11-23",
+  "end_date": "2026-12-18",
+  "prize_text": "기타 :상장 및 굿즈세트",
+  "prize_max_krw": null,
+  "target_text": "중학생, 고등학생, 일반인, 해당자 ▶ ( 인천 거주 및 생활권자 )",
+  "targets": [
+   "middle",
+   "high",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612011558195805365.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611240029"
+   }
+  ],
+  "created_at": "2026-12-02T15:22",
+  "updated_at": "2026-12-02T15:22"
+ },
+ {
   "id": "2026-125b9e",
   "title": "제5회 위즈덤하우스 어린이청소년 판타지문학상 공모",
   "official_url": "https://www.wisdomhouse.co.kr/contest/info/8",
@@ -10620,6 +10694,44 @@
   "updated_at": "2026-10-25T16:32"
  },
  {
+  "id": "2026-123b2f",
+  "title": "2027년 1월 어린이가 펴낸 그림책 공모전",
+  "official_url": "http://www.sisihan.com/2027%eb%85%84-1%ec%9b%94-%ec%96%b4%eb%a6%b0%ec%9d%b4%ea%b0%80-%ed%8e%b4%eb%82%b8-%ea%b7%b8%eb%a6%bc%ec%b1%85-%ea%b3%b5%eb%aa%a8%ec%a0%84%ec%9d%84-%ea%b0%9c%ec%b5%9c%ed%95%a9%eb%8b%88%eb%8b%a4/",
+  "apply_url": "https://www.sisihan.com/%ea%b2%8c%ec%8b%9c%ed%8c%90/%ea%b3%b5%eb%aa%a8%ec%a0%84-%ec%9d%91%eb%aa%a8%ed%95%98%ea%b8%b0/",
+  "organizer": "시시한출판",
+  "categories": [
+   "웹툰"
+  ],
+  "subcategories": [
+   "기획"
+  ],
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-31",
+  "prize_text": "기타 :그림책 출간 및 50부 선인세 (50부에 해당하는 인세를 미리 지급) 정가의 10% 인세 지급",
+  "prize_max_krw": null,
+  "target_text": "해당자 ▶ ( 유.초등학생 및 동일 연령 청소년 )",
+  "targets": [
+   "elementary",
+   "middle",
+   "high"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612011615112425553.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612010033"
+   }
+  ],
+  "created_at": "2026-12-02T15:22",
+  "updated_at": "2026-12-02T15:22"
+ },
+ {
   "id": "2026-23cd88",
   "title": "실상문학 신인문학상 작품 모집",
   "official_url": "http://cafe.naver.com/sealiterature",
@@ -10655,6 +10767,42 @@
   ],
   "created_at": "2026-10-25T16:30",
   "updated_at": "2026-10-25T16:30"
+ },
+ {
+  "id": "2026-303051",
+  "title": "2027년 1월 시시한창작그림책 공모전",
+  "official_url": "http://www.sisihan.com/2027%eb%85%84-1%ec%9b%94-%ec%8b%9c%ec%8b%9c%ed%95%9c%ec%b0%bd%ec%9e%91%ea%b7%b8%eb%a6%bc%ec%b1%85-%ea%b3%b5%eb%aa%a8%ec%a0%84%ec%9d%84-%ea%b0%9c%ec%b5%9c%ed%95%a9%eb%8b%88%eb%8b%a4/",
+  "apply_url": "https://www.sisihan.com/%ea%b2%8c%ec%8b%9c%ed%8c%90/%ea%b3%b5%eb%aa%a8%ec%a0%84-%ec%9d%91%eb%aa%a8%ed%95%98%ea%b8%b0/",
+  "organizer": "시시한출판",
+  "categories": [
+   "웹툰"
+  ],
+  "subcategories": [
+   "기획"
+  ],
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-31",
+  "prize_text": "기타 :그림책 출간 및 50부 선인세 (50부에 해당하는 인세를 미리 지급) 정가의 10% 인세 지급",
+  "prize_max_krw": null,
+  "target_text": "해당자 ▶ ( 연령, 수상 이력 등에 제한없이 누구나 응모가능 )",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612011620359300582.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612010034"
+   }
+  ],
+  "created_at": "2026-12-02T15:22",
+  "updated_at": "2026-12-02T15:22"
  },
  {
   "id": "2026-7e90ef",
@@ -11491,6 +11639,43 @@
   ],
   "created_at": "2026-10-25T16:30",
   "updated_at": "2026-10-25T16:30"
+ },
+ {
+  "id": "2027-ae7bc9",
+  "title": "New games, demos and more festival",
+  "official_url": "https://itch.io/jam/new-games-demos-and-more",
+  "apply_url": null,
+  "organizer": "itch.io",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2027-02-16",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/new-games-demos-and-more"
+   }
+  ],
+  "created_at": "2026-12-02T15:23",
+  "updated_at": "2026-12-02T15:23"
  },
  {
   "id": "2027-685ff1",
