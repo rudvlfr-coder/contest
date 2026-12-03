@@ -3466,5 +3466,41 @@
  "https://itch.io/jam/public-domain-illustration-jam": {
   "relevant": true,
   "id": "2027-6fb2a1"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112693": {
+  "relevant": true,
+  "id": "2026-41bd9c"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020001": {
+  "relevant": false,
+  "title": "[좋은생각] 제22회 생활문예대상 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020041": {
+  "relevant": false,
+  "title": "제 2회 문학과 예술 출간 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020002": {
+  "relevant": true,
+  "id": "2026-d40835"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611250009": {
+  "relevant": false,
+  "title": "2026년 영원한 청년 이상재 디자인 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611250014": {
+  "relevant": false,
+  "title": "전통의례와 디지털 현전 논문공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612020036": {
+  "relevant": false,
+  "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030001": {
+  "relevant": false,
+  "title": "2027년 부동산경매 낙찰가 맞추기 전국경연대회"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611250010": {
+  "relevant": false,
+  "title": "2026 KSDC DB 활용 사례 공모전"
  }
 }

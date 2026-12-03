@@ -11786,6 +11786,45 @@
   "updated_at": "2026-12-03T02:55"
  },
  {
+  "id": "2026-41bd9c",
+  "title": "키위웹툰 제1회 웹소설 공모전 - 당신의 이야기를 연재하세요",
+  "official_url": "https://kiwiwebtoon.com/notices/ab538cec-81ae-413d-95f1-1937a05982ab?from=wevity",
+  "apply_url": null,
+  "organizer": "키위툴즈(키위웹툰)",
+  "categories": [
+   "웹툰",
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-12-02",
+  "end_date": "2027-02-28",
+  "prize_text": "총상금 다양한 혜택",
+  "prize_max_krw": null,
+  "target_text": "제한없음,  - 누구나 참여할 수 있어요. (키위웹툰 회원가입은 만 14세 이상) - 장르 제한 없음. 다른 곳에 연재 중이거나 연재했던 본인 작품도 참여할 수 있어요. ■ 심사 기준 - 작품성: 이야기의 독창성과 완성도 - 연재성: 꾸준히 이어갈 수 있는 이야기인지 - 독자 반응: 조회수, 관심",
+  "targets": [
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261203150738_593551a3.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112693"
+   }
+  ],
+  "created_at": "2026-12-03T19:51",
+  "updated_at": "2026-12-03T19:51"
+ },
+ {
   "id": "2027-4bbfaa",
   "title": "2027 레드버튼 보드게임 공모전",
   "official_url": "https://redbutton.co.kr/contact/공지사항/?uid=174&mod=document&pageid=1",
@@ -11894,6 +11933,47 @@
   ],
   "created_at": "2026-11-01T08:20",
   "updated_at": "2026-11-01T08:20"
+ },
+ {
+  "id": "2026-d40835",
+  "title": "GoodNovel 시리즈 웹소설 공모전 ⎹ 영감 버스: 첫 번째 정류장【사랑 갈아타겠습니다！】",
+  "official_url": "http://www.goodnovel.com/contests/the-series/413",
+  "apply_url": "https://www.goodnovel.com/co-editor/2022?c=whIoZiDE",
+  "organizer": "굿노벨 (GoodNovel)",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [
+   "기획"
+  ],
+  "start_date": "2026-12-02",
+  "end_date": "2027-03-02",
+  "prize_text": "기타 :1. 참가 조건을 충족하고 누적 조회수 80,000회를 달성한 작품 중 한 작품을 선정하여 $1,000의 상금을 수여합니다. 2. 참가 조건을 충족한 작품 중 누적 조회수 20,000회를 달성한 작품은 $300의 상금을 받을 수 있습니다.",
+  "prize_max_krw": 80000,
+  "target_text": "유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인",
+  "targets": [
+   "elementary",
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612021153003746557.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020002"
+   }
+  ],
+  "created_at": "2026-12-03T19:51",
+  "updated_at": "2026-12-03T19:51"
  },
  {
   "id": "2027-492554",
