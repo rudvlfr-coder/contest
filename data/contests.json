@@ -10089,6 +10089,43 @@
   "updated_at": "2026-11-30T12:11"
  },
  {
+  "id": "2026-a7b678",
+  "title": "Craftpix Indie Jam #2-2026",
+  "official_url": "https://itch.io/jam/craftpix-indie-jam-2-2026",
+  "apply_url": null,
+  "organizer": "Free Game Assets (GUI, Sprite, Tilesets)",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-14",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/craftpix-indie-jam-2-2026"
+   }
+  ],
+  "created_at": "2026-12-04T06:55",
+  "updated_at": "2026-12-04T06:55"
+ },
+ {
   "id": "2026-ffe66e",
   "title": "PROCJAM - The Procedural Generation Jam",
   "official_url": "https://itch.io/jam/procjam",
@@ -10511,6 +10548,43 @@
   "updated_at": "2026-11-14T08:28"
  },
  {
+  "id": "2026-a642d2",
+  "title": "Secret Santa Jam 2026",
+  "official_url": "https://itch.io/jam/secret-santa-2026",
+  "apply_url": null,
+  "organizer": "Sheepolution, kya",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-21",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/secret-santa-2026"
+   }
+  ],
+  "created_at": "2026-12-04T06:55",
+  "updated_at": "2026-12-04T06:55"
+ },
+ {
   "id": "2026-8aca3b",
   "title": "GAME LAB",
   "official_url": "https://itch.io/jam/our-game-lab",
@@ -10879,6 +10953,41 @@
   ],
   "created_at": "2026-10-25T16:31",
   "updated_at": "2026-10-25T16:31"
+ },
+ {
+  "id": "2026-b69936",
+  "title": "제2회 달리 그림책&동화책 공모전",
+  "official_url": "https://linktr.ee/dahli_books",
+  "apply_url": null,
+  "organizer": "달리출판사",
+  "categories": [
+   "웹툰",
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-12-03",
+  "end_date": "2026-12-31",
+  "prize_text": "1등 500만원 / 총상금 1천만원이하",
+  "prize_max_krw": 5000000,
+  "target_text": "제한없음,  - 신인 및 기성 작가 누구나! 2인 이상의 공동 창작물도 응모 가능 ■ 공모전 선정 및 시상 * 각 부문 당선작 1~2편 내외 ** 당선작 1편당 상패 및 선인세 500만 원 ■ 응모 마감 - 2026년 12월 31일(목) ■ 응모 방법 - 응모 지원서와 작품 이메일로 접수 * 창작",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261203230640_bbf60701.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112724"
+   }
+  ],
+  "created_at": "2026-12-04T06:54",
+  "updated_at": "2026-12-04T06:54"
  },
  {
   "id": "2026-e5fb1e",
@@ -11291,6 +11400,42 @@
   ],
   "created_at": "2026-10-25T16:31",
   "updated_at": "2026-10-25T16:31"
+ },
+ {
+  "id": "2026-393458",
+  "title": "숲속동화문학회 제15회 전국어린이독후감 쓰기 대회",
+  "official_url": "https://cafe.daum.net/chorokiya/eB5/510",
+  "apply_url": null,
+  "organizer": "숲속동화문학회",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [
+   "대회"
+  ],
+  "start_date": "2026-12-10",
+  "end_date": "2027-01-20",
+  "prize_text": "총상금 다양한 혜택",
+  "prize_max_krw": null,
+  "target_text": "어린이, 기타",
+  "targets": [
+   "elementary"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261204000034_f212f390.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112645"
+   }
+  ],
+  "created_at": "2026-12-04T06:54",
+  "updated_at": "2026-12-04T06:54"
  },
  {
   "id": "2026-7a59d9",
