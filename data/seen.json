@@ -3582,5 +3582,13 @@
  "https://itch.io/jam/mini-jam-225-trains": {
   "relevant": true,
   "id": "2026-369f55"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112698": {
+  "relevant": true,
+  "id": "2026-5faf20"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611300006": {
+  "relevant": false,
+  "title": "2027 국제학생미술대회"
  }
 }

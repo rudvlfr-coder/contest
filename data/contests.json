@@ -10659,6 +10659,38 @@
   "updated_at": "2026-12-04T06:55"
  },
  {
+  "id": "2026-5faf20",
+  "title": "[gling] 크리스마스 시나리오 공모전",
+  "official_url": "https://chat.gling.co.kr/benefits/events/545df31f-7766-4ec9-8485-153fcb0efe2e",
+  "apply_url": null,
+  "organizer": "gling",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-23",
+  "prize_text": "1등 100만원 / 총상금 1천만원이하",
+  "prize_max_krw": 1000000,
+  "target_text": null,
+  "targets": [],
+  "student_eligible": "unknown",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261204204421_e7866a67.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112698"
+   }
+  ],
+  "created_at": "2026-12-05T02:34",
+  "updated_at": "2026-12-05T02:34"
+ },
+ {
   "id": "2026-f17c6f",
   "title": "캐릭터챗 시나리오 공모전",
   "official_url": "http://chat.gling.co.kr/benefits/events/545df31f-7766-4ec9-8485-153fcb0efe2e",
