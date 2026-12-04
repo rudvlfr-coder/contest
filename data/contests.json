@@ -9632,6 +9632,43 @@
   "updated_at": "2026-11-04T18:47"
  },
  {
+  "id": "2026-369f55",
+  "title": "Mini Jam 225: Trains",
+  "official_url": "https://itch.io/jam/mini-jam-225-trains",
+  "apply_url": null,
+  "organizer": "ZahranW",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-07",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/mini-jam-225-trains"
+   }
+  ],
+  "created_at": "2026-12-04T20:21",
+  "updated_at": "2026-12-04T20:21"
+ },
+ {
   "id": "2026-b9ba12",
   "title": "2026 제천시장배 전국 e-스포츠 대회",
   "official_url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112329",
@@ -10236,6 +10273,43 @@
   "updated_at": "2026-11-30T12:12"
  },
  {
+  "id": "2026-ecdb4e",
+  "title": "Uplifting Game Jam - CASH PRIZES $$",
+  "official_url": "https://itch.io/jam/uplifting-game-jam-cash-prizes-10",
+  "apply_url": null,
+  "organizer": "LightBearSoftware, SeeOne",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-15",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/uplifting-game-jam-cash-prizes-10"
+   }
+  ],
+  "created_at": "2026-12-04T20:21",
+  "updated_at": "2026-12-04T20:21"
+ },
+ {
   "id": "2026-ae070e",
   "title": "Metroidvania Month Finale",
   "official_url": "https://itch.io/jam/metroidvania-month-34",
@@ -10583,6 +10657,49 @@
   ],
   "created_at": "2026-12-04T06:55",
   "updated_at": "2026-12-04T06:55"
+ },
+ {
+  "id": "2026-f17c6f",
+  "title": "캐릭터챗 시나리오 공모전",
+  "official_url": "http://chat.gling.co.kr/benefits/events/545df31f-7766-4ec9-8485-153fcb0efe2e",
+  "apply_url": "https://chat.gling.co.kr/benefits/events/545df31f-7766-4ec9-8485-153fcb0efe2e",
+  "organizer": "gling",
+  "categories": [
+   "웹소설",
+   "게임"
+  ],
+  "subcategories": [
+   "원화",
+   "기획"
+  ],
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-23",
+  "prize_text": "상금(총상금 : 300만원 / 1위 : 100만원)",
+  "prize_max_krw": 3000000,
+  "target_text": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인",
+  "targets": [
+   "elementary",
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612041345518926836.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040035"
+   }
+  ],
+  "created_at": "2026-12-04T20:20",
+  "updated_at": "2026-12-04T20:20"
  },
  {
   "id": "2026-8aca3b",
@@ -10958,20 +11075,27 @@
   "id": "2026-b69936",
   "title": "제2회 달리 그림책&동화책 공모전",
   "official_url": "https://linktr.ee/dahli_books",
-  "apply_url": null,
+  "apply_url": "https://tr.ee/1piZUvVYXa",
   "organizer": "달리출판사",
   "categories": [
    "웹툰",
    "웹소설"
   ],
-  "subcategories": [],
+  "subcategories": [
+   "기획"
+  ],
   "start_date": "2026-12-03",
   "end_date": "2026-12-31",
   "prize_text": "1등 500만원 / 총상금 1천만원이하",
   "prize_max_krw": 5000000,
   "target_text": "제한없음,  - 신인 및 기성 작가 누구나! 2인 이상의 공동 창작물도 응모 가능 ■ 공모전 선정 및 시상 * 각 부문 당선작 1~2편 내외 ** 당선작 1편당 상패 및 선인세 500만 원 ■ 응모 마감 - 2026년 12월 31일(목) ■ 응모 방법 - 응모 지원서와 작품 이메일로 접수 * 창작",
   "targets": [
-   "general"
+   "general",
+   "elementary",
+   "middle",
+   "high",
+   "univ",
+   "grad"
   ],
   "student_eligible": "yes",
   "region": "domestic",
@@ -10984,10 +11108,14 @@
    {
     "site": "wevity",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112724"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612030036"
    }
   ],
   "created_at": "2026-12-04T06:54",
-  "updated_at": "2026-12-04T06:54"
+  "updated_at": "2026-12-04T20:20"
  },
  {
   "id": "2026-e5fb1e",
