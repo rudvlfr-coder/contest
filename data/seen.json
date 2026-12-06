@@ -3590,5 +3590,21 @@
  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611300006": {
   "relevant": false,
   "title": "2027 국제학생미술대회"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030016": {
+  "relevant": false,
+  "title": "2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611110030": {
+  "relevant": false,
+  "title": "2027 서울국제정원박람회 작가정원 국제공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612030016": {
+  "relevant": false,
+  "title": "2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안"
+ },
+ "https://itch.io/jam/ai-jam-6": {
+  "relevant": true,
+  "id": "2026-8ee210"
  }
 }

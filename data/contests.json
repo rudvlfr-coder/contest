@@ -11372,6 +11372,43 @@
   "updated_at": "2026-10-25T16:33"
  },
  {
+  "id": "2026-8ee210",
+  "title": "AI Browser Game Jam 6",
+  "official_url": "https://itch.io/jam/ai-jam-6",
+  "apply_url": null,
+  "organizer": "Focaccai",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-19",
+  "end_date": "2027-01-04",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/ai-jam-6"
+   }
+  ],
+  "created_at": "2026-12-07T02:35",
+  "updated_at": "2026-12-07T02:35"
+ },
+ {
   "id": "2026-19e674",
   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
   "official_url": "https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05",
