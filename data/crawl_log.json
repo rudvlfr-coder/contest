@@ -1,58 +1,6 @@
 [
  {
   "site": "wevity",
-  "started_at": "2026-11-06T18:49:19",
-  "listed": 74,
-  "already_seen": 71,
-  "irrelevant": 1,
-  "new": 2,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-11-06T18:50:04"
- },
- {
-  "site": "contestkorea",
-  "started_at": "2026-11-06T18:50:04",
-  "listed": 217,
-  "already_seen": 211,
-  "irrelevant": 4,
-  "new": 1,
-  "merged": 1,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-11-06T18:50:42"
- },
- {
-  "site": "mgood",
-  "started_at": "2026-11-06T18:50:42",
-  "listed": 4,
-  "already_seen": 4,
-  "irrelevant": 0,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-11-06T18:50:53"
- },
- {
-  "site": "itchio",
-  "started_at": "2026-11-06T18:50:53",
-  "listed": 32,
-  "already_seen": 32,
-  "irrelevant": 0,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-11-06T18:51:05"
- },
- {
-  "site": "wevity",
   "started_at": "2026-11-07T08:24:41",
   "listed": 74,
   "already_seen": 74,
@@ -2598,5 +2546,58 @@
   "errors": [],
   "posters": 0,
   "finished_at": "2026-12-08T16:57:53"
+ },
+ {
+  "site": "wevity",
+  "started_at": "2026-12-09T06:01:21",
+  "listed": 52,
+  "already_seen": 51,
+  "irrelevant": 1,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2026-12-09T06:02:00"
+ },
+ {
+  "site": "contestkorea",
+  "started_at": "2026-12-09T06:02:00",
+  "listed": 112,
+  "already_seen": 112,
+  "irrelevant": 0,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2026-12-09T06:02:32"
+ },
+ {
+  "site": "mgood",
+  "started_at": "2026-12-09T06:02:32",
+  "listed": 0,
+  "already_seen": 0,
+  "irrelevant": 0,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [
+   "https://www.mgood.co.kr/contest/21001_contest_list.php?page=1 요청 3회 실패: _ssl.c:994: The handshake operation timed out"
+  ],
+  "finished_at": "2026-12-09T06:04:23"
+ },
+ {
+  "site": "itchio",
+  "started_at": "2026-12-09T06:04:23",
+  "listed": 26,
+  "already_seen": 26,
+  "irrelevant": 0,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2026-12-09T06:04:33"
  }
 ]
