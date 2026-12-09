@@ -3646,5 +3646,21 @@
  "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112725": {
   "relevant": false,
   "title": "투데이신문 제12회 직장인 신춘문예 작품 공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611300040": {
+  "relevant": false,
+  "title": "2027 갤러리「사계」전시 공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010009": {
+  "relevant": false,
+  "title": "제1회 선봄 AI 박람회"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010027": {
+  "relevant": false,
+  "title": "2026 서울대 소형 자율드론 챌린지"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612010011": {
+  "relevant": false,
+  "title": "2026년 김천시시설관리공단「재난·안전 아이디어 공모전」"
  }
 }
