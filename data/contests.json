@@ -10659,6 +10659,43 @@
   "updated_at": "2026-12-04T06:55"
  },
  {
+  "id": "2026-b555bb",
+  "title": "Cozy Winter Jam 2026 ⛄",
+  "official_url": "https://itch.io/jam/cozy-winter-jam-2026",
+  "apply_url": null,
+  "organizer": "Virtual Turtle Games",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-21",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/cozy-winter-jam-2026"
+   }
+  ],
+  "created_at": "2026-12-10T19:55",
+  "updated_at": "2026-12-10T19:55"
+ },
+ {
   "id": "2026-5faf20",
   "title": "[gling] 크리스마스 시나리오 공모전",
   "official_url": "https://chat.gling.co.kr/benefits/events/545df31f-7766-4ec9-8485-153fcb0efe2e",
@@ -10847,6 +10884,42 @@
   ],
   "created_at": "2026-11-06T18:50",
   "updated_at": "2026-11-06T18:50"
+ },
+ {
+  "id": "2026-858707",
+  "title": "종로구의회 홍보캐릭터 공모전",
+  "official_url": "https://council.jongno.go.kr/council/bbs/BBSMSTR_000000000523/view.do?nttId=247533&menuNo=400037&pageIndex=1",
+  "apply_url": null,
+  "organizer": "종로구의회",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "원화"
+  ],
+  "start_date": "2026-12-02",
+  "end_date": "2026-12-29",
+  "prize_text": "1등 150만원 / 총상금 1천만원이하",
+  "prize_max_krw": 1500000,
+  "target_text": "제한없음,  : 종로구의회에 관심있는 전 국민 누구나 - 개인 혹은 팀(3인 이하)로 참가 가능하며, 지역제한 없음 - 다작 응모 가능하나 중복시상은 불가함 ■ 접수기간 : 2026. 12. 2.(수) ~ 12. 29.(화) 18:00 까지 ■ 공모분야 : 종로구의회 캐릭터 및 명칭 ■ 공모주제 ",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261210095929_cc8522c9.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112730"
+   }
+  ],
+  "created_at": "2026-12-10T19:53",
+  "updated_at": "2026-12-10T19:53"
  },
  {
   "id": "2026-b74755",
@@ -11675,6 +11748,43 @@
   ],
   "created_at": "2026-11-09T18:47",
   "updated_at": "2026-11-09T18:47"
+ },
+ {
+  "id": "2027-b6f0e2",
+  "title": "Comfy Jam: Winter🗻",
+  "official_url": "https://itch.io/jam/comfy-jam-winter-2027",
+  "apply_url": null,
+  "organizer": "Macrow",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2027-01-10",
+  "end_date": "2027-01-24",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/comfy-jam-winter-2027"
+   }
+  ],
+  "created_at": "2026-12-10T19:55",
+  "updated_at": "2026-12-10T19:55"
  },
  {
   "id": "2027-e6bc50",
