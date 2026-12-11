@@ -9893,13 +9893,14 @@
   "id": "2026-4d5a0c",
   "title": "AI게임·아트 페스타 2026 WINTER 대학생 디지털아트 공모전 with NC AI",
   "official_url": "https://www.xstage.co/ko/contest/af26w",
-  "apply_url": null,
+  "apply_url": "https://www.xstage.co/ko/contest/af26w/apply",
   "organizer": "AI게임·아트 페스타 조직위원회",
   "categories": [
    "게임"
   ],
   "subcategories": [
-   "AI"
+   "AI",
+   "기획"
   ],
   "start_date": "2026-12-01",
   "end_date": "2026-12-13",
@@ -9920,10 +9921,14 @@
    {
     "site": "wevity",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112675"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612030012"
    }
   ],
   "created_at": "2026-12-02T15:21",
-  "updated_at": "2026-12-02T15:21"
+  "updated_at": "2026-12-11T11:12"
  },
  {
   "id": "2026-555abf",
@@ -12202,6 +12207,43 @@
   ],
   "created_at": "2026-10-25T16:33",
   "updated_at": "2026-10-25T16:33"
+ },
+ {
+  "id": "2027-0fc971",
+  "title": "MISSED Fest (FEB 2027)",
+  "official_url": "https://itch.io/jam/missed-fest",
+  "apply_url": null,
+  "organizer": "grizzle404",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2027-02-23",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/missed-fest"
+   }
+  ],
+  "created_at": "2026-12-11T11:13",
+  "updated_at": "2026-12-11T11:13"
  },
  {
   "id": "2026-f0066a",
