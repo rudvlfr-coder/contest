@@ -10205,6 +10205,43 @@
   "updated_at": "2026-12-04T06:55"
  },
  {
+  "id": "2026-c5f224",
+  "title": "Micro Jam 071: Coffee ($350+ Prizes!)",
+  "official_url": "https://itch.io/jam/micro-jam-071",
+  "apply_url": null,
+  "organizer": "tommy",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-14",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/micro-jam-071"
+   }
+  ],
+  "created_at": "2026-12-12T11:01",
+  "updated_at": "2026-12-12T11:01"
+ },
+ {
   "id": "2026-ffe66e",
   "title": "PROCJAM - The Procedural Generation Jam",
   "official_url": "https://itch.io/jam/procjam",
@@ -10588,6 +10625,44 @@
   ],
   "created_at": "2026-11-13T08:27",
   "updated_at": "2026-11-20T12:46"
+ },
+ {
+  "id": "2026-ecfd94",
+  "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
+  "official_url": "https://bageljam-campus.bagelcode.ai/snu-2027",
+  "apply_url": null,
+  "organizer": "베이글코드",
+  "categories": [
+   "게임",
+   "대학"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "AI"
+  ],
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-20",
+  "prize_text": "1등 500만원 / 총상금 3천만원~1천만원",
+  "prize_max_krw": 5000000,
+  "target_text": " : 서울대학교 학생 ■ 시상내역 - 종합 평가 1등 / 대상 / 500만원 - 종합 평가 2등 / 최우수상 / 300만원 - 종합 평가 3등 / 우수상 / 200만원 - 아이디어 / 특별상 / 100만원 ■ 문의 - bageljam-campus@bagelcode.com",
+  "targets": [
+   "univ"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261212003436_efcb338d.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112810"
+   }
+  ],
+  "created_at": "2026-12-12T11:00",
+  "updated_at": "2026-12-12T11:00"
  },
  {
   "id": "2026-181136",
@@ -11717,6 +11792,43 @@
   "updated_at": "2026-12-01T20:17"
  },
  {
+  "id": "2027-d291be",
+  "title": "Queble's Jam - 2027 ($100 prize)",
+  "official_url": "https://itch.io/jam/quebles-jam-2027",
+  "apply_url": null,
+  "organizer": "Queble",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2027-01-10",
+  "end_date": "2027-01-18",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/quebles-jam-2027"
+   }
+  ],
+  "created_at": "2026-12-12T11:01",
+  "updated_at": "2026-12-12T11:01"
+ },
+ {
   "id": "2027-f1ad13",
   "title": "2027 오펜 공모전 (스토리텔러)",
   "official_url": "https://open.cjenm.com/ko/applyinfo/story/",
@@ -12050,6 +12162,43 @@
   "updated_at": "2026-10-25T16:31"
  },
  {
+  "id": "2027-8129bb",
+  "title": "[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero",
+  "official_url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+  "apply_url": null,
+  "organizer": "Tripoai",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2027-01-01",
+  "end_date": "2027-01-31",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/tripo-game-jam-chapter-zero"
+   }
+  ],
+  "created_at": "2026-12-12T11:01",
+  "updated_at": "2026-12-12T11:01"
+ },
+ {
   "id": "2026-fb3c37",
   "title": "키위 오픈 기념 웹툰 연재 공모전 (누구나 작가가 될 수 있다)",
   "official_url": "https://kiwiwebtoon.com",
@@ -12244,6 +12393,42 @@
   ],
   "created_at": "2026-12-02T15:23",
   "updated_at": "2026-12-02T15:23"
+ },
+ {
+  "id": "2026-8a5dec",
+  "title": "제4회 신인작가 출판공모전",
+  "official_url": "https://blog.naver.com/gutenberg_/224512537808",
+  "apply_url": null,
+  "organizer": "구텐베르크",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-12-11",
+  "end_date": "2027-02-18",
+  "prize_text": "총상금 다양한 혜택",
+  "prize_max_krw": null,
+  "target_text": "제한없음,  - 전국의 작가 지망생 누구나. 개인과 팀 모두 응모할 수 있습니다. 전자책이나 독립출판 경험이 있는 분도 미발표 원고로 응모할 수 있습니다. ■ 출품 규격 - 소설, 산문, 비문학 원고는 10,000자 이상, 시는 30편 이상입니다. 자유 양식이며, 집필 중인 원고는 목차와 작품 소",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261211234303_f2c6f58f.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "분류 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112850"
+   }
+  ],
+  "created_at": "2026-12-12T11:00",
+  "updated_at": "2026-12-12T11:00"
  },
  {
   "id": "2027-685ff1",

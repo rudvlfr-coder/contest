@@ -3714,5 +3714,33 @@
  "https://itch.io/jam/mini-jame-gam-62": {
   "relevant": true,
   "id": "2026-135228"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112809": {
+  "relevant": false,
+  "title": "제85회 CRAMONG WINTER 디자인 공모전"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112810": {
+  "relevant": true,
+  "id": "2026-ecfd94"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112850": {
+  "relevant": true,
+  "id": "2026-8a5dec"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112811": {
+  "relevant": false,
+  "title": "제7회 계간 파란 신인상 공모"
+ },
+ "https://itch.io/jam/micro-jam-071": {
+  "relevant": true,
+  "id": "2026-c5f224"
+ },
+ "https://itch.io/jam/quebles-jam-2027": {
+  "relevant": true,
+  "id": "2027-d291be"
+ },
+ "https://itch.io/jam/tripo-game-jam-chapter-zero": {
+  "relevant": true,
+  "id": "2027-8129bb"
  }
 }
