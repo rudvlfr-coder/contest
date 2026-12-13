@@ -3754,5 +3754,13 @@
  "https://itch.io/jam/jame-gam-christmas-edition": {
   "relevant": true,
   "id": "2026-022303"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090030": {
+  "relevant": false,
+  "title": "제85회 CRAMONG WINTER 디자인 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612090031": {
+  "relevant": false,
+  "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집(~'26.12.20)"
  }
 }
