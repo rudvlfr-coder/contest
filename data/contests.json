@@ -10813,6 +10813,43 @@
   "updated_at": "2026-12-10T19:55"
  },
  {
+  "id": "2026-022303",
+  "title": "Jame Gam Christmas Edition",
+  "official_url": "https://itch.io/jam/jame-gam-christmas-edition",
+  "apply_url": null,
+  "organizer": "Jame Gam, tiimo, AmiableVegetable",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-16",
+  "end_date": "2026-12-23",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/jame-gam-christmas-edition"
+   }
+  ],
+  "created_at": "2026-12-13T09:46",
+  "updated_at": "2026-12-13T09:46"
+ },
+ {
   "id": "2026-5faf20",
   "title": "[gling] 크리스마스 시나리오 공모전",
   "official_url": "https://chat.gling.co.kr/benefits/events/545df31f-7766-4ec9-8485-153fcb0efe2e",
@@ -11216,6 +11253,45 @@
   ],
   "created_at": "2026-12-02T15:22",
   "updated_at": "2026-12-02T15:22"
+ },
+ {
+  "id": "2026-538b94",
+  "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+  "official_url": "https://dream-challenge.baze.cloud/",
+  "apply_url": null,
+  "organizer": "교육부, 한국장학재단",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "AI",
+   "대회"
+  ],
+  "start_date": "2026-11-24",
+  "end_date": "2026-12-31",
+  "prize_text": "1등 500만원 / 총상금 3천만원~1천만원",
+  "prize_max_krw": 5000000,
+  "target_text": " - AI 온이음 참여 고등학생 - 팀원 전원이 AI 온이음 참여 학생이어야 합니다. 같은 학교의 AI 온이음 미참여 학생은 팀원으로 참여할 수 없습니다. ■ 시상 : 본선 진출 12팀 전원 시상 3,000만 원 - 대상 : 트랙 통합 1팀 / 500만 원 - 최우수상 : 트랙별 1팀 ",
+  "targets": [
+   "high"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261213012719_aaca4d09.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "분류 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112818"
+   }
+  ],
+  "created_at": "2026-12-13T09:45",
+  "updated_at": "2026-12-13T09:45"
  },
  {
   "id": "2026-7e90ef",
