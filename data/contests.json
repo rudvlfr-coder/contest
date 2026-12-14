@@ -10702,6 +10702,49 @@
   "updated_at": "2026-11-11T08:24"
  },
  {
+  "id": "2026-2010ea",
+  "title": "굿즈 창업 꿈나무 모집! 연무랑길 올빼미 굿즈 팝업",
+  "official_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612110030",
+  "apply_url": "https://forms.gle/4sJxxds4amfvCh749",
+  "organizer": "맨땅에헤딩즈",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "원화",
+   "기획",
+   "AI"
+  ],
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-21",
+  "prize_text": "기타 :전문가 멘토링 / 시제품 제작 지원 / 팝업 현장 판매",
+  "prize_max_krw": null,
+  "target_text": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인",
+  "targets": [
+   "elementary",
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612111744583208309.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612110030"
+   }
+  ],
+  "created_at": "2026-12-14T19:19",
+  "updated_at": "2026-12-14T19:19"
+ },
+ {
   "id": "2026-2acf98",
   "title": "Month of Horror #3: Endless Ocean",
   "official_url": "https://itch.io/jam/month-of-horror-3",
@@ -11525,6 +11568,43 @@
   ],
   "created_at": "2026-08-20T12:11",
   "updated_at": "2026-08-20T12:11"
+ },
+ {
+  "id": "2026-5d5d3c",
+  "title": "Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)",
+  "official_url": "https://itch.io/jam/slapjam-ai-4",
+  "apply_url": null,
+  "organizer": "slapjam, tommy, Arashi",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-30",
+  "end_date": "2027-01-01",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/slapjam-ai-4"
+   }
+  ],
+  "created_at": "2026-12-14T19:19",
+  "updated_at": "2026-12-14T19:19"
  },
  {
   "id": "2027-3075fb",

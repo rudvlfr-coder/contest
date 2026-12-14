@@ -3782,5 +3782,41 @@
  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031810001&str_no=202611200039": {
   "relevant": false,
   "title": "2027 에몬스 장학생 [19기]"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612110029": {
+  "relevant": false,
+  "title": "제4회 신인작가 출판공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612040008": {
+  "relevant": false,
+  "title": "이오북스 로고 디자인 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110027": {
+  "relevant": false,
+  "title": "CICA 미술관 국제전 “Text-ure 2027” 공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612140012": {
+  "relevant": false,
+  "title": "2026년 12월 KESEL 다 함께 Christmas 영어 말하기 대회 with Compass Publishing & e-future"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612120001": {
+  "relevant": false,
+  "title": "첫선 — 제1회 AI 창작·메이커 등단전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612110030": {
+  "relevant": true,
+  "id": "2026-2010ea"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612110012": {
+  "relevant": false,
+  "title": "ZENprep Global AI Marketing Challenge"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612040049": {
+  "relevant": false,
+  "title": "2027 원코리아 유스챌린지 공모전"
+ },
+ "https://itch.io/jam/slapjam-ai-4": {
+  "relevant": true,
+  "id": "2026-5d5d3c"
  }
 }
