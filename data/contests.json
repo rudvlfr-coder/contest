@@ -12661,7 +12661,10 @@
    "웹툰",
    "웹소설"
   ],
-  "subcategories": [],
+  "subcategories": [
+   "기획",
+   "AI"
+  ],
   "start_date": "2026-12-02",
   "end_date": "2027-02-28",
   "prize_text": "총상금 다양한 혜택",
@@ -12685,10 +12688,14 @@
    {
     "site": "wevity",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112693"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040009"
    }
   ],
   "created_at": "2026-12-03T19:51",
-  "updated_at": "2026-12-03T19:51"
+  "updated_at": "2026-12-14T09:20"
  },
  {
   "id": "2027-4bbfaa",
