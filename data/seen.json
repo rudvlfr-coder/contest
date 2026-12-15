@@ -3818,5 +3818,25 @@
  "https://itch.io/jam/slapjam-ai-4": {
   "relevant": true,
   "id": "2026-5d5d3c"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202103080029": {
+  "relevant": false,
+  "title": "[][][] 참고용 샘플 [][][] >> 우측 [수정] 클릭!!"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612140031": {
+  "relevant": false,
+  "title": "『수필가』 2027년 봄호 신인등단 작품 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612150001": {
+  "relevant": false,
+  "title": "위티배너 현수막 디자인 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612070016": {
+  "relevant": false,
+  "title": "2027 K-IBC 대학생 국제 창업 경진대회"
+ },
+ "https://itch.io/jam/alive-internet-jam": {
+  "relevant": true,
+  "id": "2026-126093"
  }
 }

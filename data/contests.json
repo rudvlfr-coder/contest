@@ -11083,6 +11083,43 @@
   "updated_at": "2026-11-06T18:50"
  },
  {
+  "id": "2026-126093",
+  "title": "alive internet jam",
+  "official_url": "https://itch.io/jam/alive-internet-jam",
+  "apply_url": null,
+  "organizer": "evanciao",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-28",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/alive-internet-jam"
+   }
+  ],
+  "created_at": "2026-12-15T14:56",
+  "updated_at": "2026-12-15T14:56"
+ },
+ {
   "id": "2026-858707",
   "title": "종로구의회 홍보캐릭터 공모전",
   "official_url": "https://council.jongno.go.kr/council/bbs/BBSMSTR_000000000523/view.do?nttId=247533&menuNo=400037&pageIndex=1",
