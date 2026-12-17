@@ -11042,6 +11042,43 @@
   "updated_at": "2026-10-25T16:33"
  },
  {
+  "id": "2026-67445f",
+  "title": "Improve My Game Jam 48",
+  "official_url": "https://itch.io/jam/improve-my-game-jam-48",
+  "apply_url": null,
+  "organizer": "anomrac21",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-26",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/improve-my-game-jam-48"
+   }
+  ],
+  "created_at": "2026-12-18T00:31",
+  "updated_at": "2026-12-18T00:31"
+ },
+ {
   "id": "2026-5af942",
   "title": "2026 제4회 전남광주 북구청장배 전국 아마추어 e스포츠 대회",
   "official_url": "http://www.readyon.kr/tournament/697c0d48-c26c-4506-a478-37039e0ca495?tab=notices",
@@ -11755,6 +11792,80 @@
   "updated_at": "2026-10-25T16:33"
  },
  {
+  "id": "2027-2f26cd",
+  "title": "Playtest & Feedback Exchange Jam #11",
+  "official_url": "https://itch.io/jam/playtest-feedback-exchange-jam-11",
+  "apply_url": null,
+  "organizer": "One Joyful Day",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2027-01-02",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/playtest-feedback-exchange-jam-11"
+   }
+  ],
+  "created_at": "2026-12-18T00:31",
+  "updated_at": "2026-12-18T00:31"
+ },
+ {
+  "id": "2026-131f48",
+  "title": "TOY BOX JAM 2026",
+  "official_url": "https://itch.io/jam/toy-box-jam-2026",
+  "apply_url": null,
+  "organizer": "ThatTomHall",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-19",
+  "end_date": "2027-01-04",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/toy-box-jam-2026"
+   }
+  ],
+  "created_at": "2026-12-18T00:31",
+  "updated_at": "2026-12-18T00:31"
+ },
+ {
   "id": "2026-8ee210",
   "title": "AI Browser Game Jam 6",
   "official_url": "https://itch.io/jam/ai-jam-6",
@@ -11908,6 +12019,43 @@
   "updated_at": "2026-10-25T16:32"
  },
  {
+  "id": "2026-1b3f33",
+  "title": "제25회 시작신인상 공모전",
+  "official_url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112972",
+  "apply_url": null,
+  "organizer": "(주)천년의시작",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2026-12-01",
+  "end_date": "2027-01-10",
+  "prize_text": "1등 100만원 / 총상금 1천만원이하",
+  "prize_max_krw": 1000000,
+  "target_text": "일반인, 대학생",
+  "targets": [
+   "univ",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261217184546_2bec5ff2.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "분류 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112972"
+   }
+  ],
+  "created_at": "2026-12-18T00:30",
+  "updated_at": "2026-12-18T00:30"
+ },
+ {
   "id": "2026-725b93",
   "title": "제1회 ALONA 웹소설 공모전",
   "official_url": "https://wealona.com/#/contest",
@@ -11946,6 +12094,86 @@
   ],
   "created_at": "2026-11-09T18:48",
   "updated_at": "2026-11-16T08:31"
+ },
+ {
+  "id": "2026-90aa4c",
+  "title": "GenRank.com 개발·영상 공모전 2027",
+  "official_url": "https://www.genrank.com/ko-kr/contest",
+  "apply_url": null,
+  "organizer": "주식회사 어크로스",
+  "categories": [
+   "웹툰",
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍"
+  ],
+  "start_date": "2026-12-21",
+  "end_date": "2027-01-11",
+  "prize_text": "1등 300만원 / 총상금 3천만원~1천만원",
+  "prize_max_krw": 3000000,
+  "target_text": "일반인, 대학생, 청소년,  - 만 14세 이상 국내 거주자 (국적 무관) - 개인 또는 2~4인 팀 ■ 공모전 시상 : 트랙별 동일, 총상금 1,000만 원 - 1위 300만 원 - 2위 100만 원 - 3위 50만 원 - 인기상 50만 원 ■ 참가방법 - 공모전 페이지에서 Google 로그인 후 참가 등록 및",
+  "targets": [
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261217203258_5ef040f4.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "분류 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112974"
+   }
+  ],
+  "created_at": "2026-12-18T00:30",
+  "updated_at": "2026-12-18T00:30"
+ },
+ {
+  "id": "2027-e16203",
+  "title": "MEAT on MARS ($1000 in prizes)",
+  "official_url": "https://itch.io/jam/meat-on-mars",
+  "apply_url": null,
+  "organizer": "Clean Meat Alliance",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2027-01-09",
+  "end_date": "2027-01-13",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/meat-on-mars"
+   }
+  ],
+  "created_at": "2026-12-18T00:31",
+  "updated_at": "2026-12-18T00:31"
  },
  {
   "id": "2026-77ddfc",
