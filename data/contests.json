@@ -11166,7 +11166,9 @@
    "게임"
   ],
   "subcategories": [
-   "원화"
+   "원화",
+   "기획",
+   "AI"
   ],
   "start_date": "2026-12-02",
   "end_date": "2026-12-29",
@@ -11174,7 +11176,12 @@
   "prize_max_krw": 1500000,
   "target_text": "제한없음,  : 종로구의회에 관심있는 전 국민 누구나 - 개인 혹은 팀(3인 이하)로 참가 가능하며, 지역제한 없음 - 다작 응모 가능하나 중복시상은 불가함 ■ 접수기간 : 2026. 12. 2.(수) ~ 12. 29.(화) 18:00 까지 ■ 공모분야 : 종로구의회 캐릭터 및 명칭 ■ 공모주제 ",
   "targets": [
-   "general"
+   "general",
+   "elementary",
+   "middle",
+   "high",
+   "univ",
+   "grad"
   ],
   "student_eligible": "yes",
   "region": "domestic",
@@ -11187,10 +11194,14 @@
    {
     "site": "wevity",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112730"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090035"
    }
   ],
   "created_at": "2026-12-10T19:53",
-  "updated_at": "2026-12-10T19:53"
+  "updated_at": "2026-12-18T10:50"
  },
  {
   "id": "2026-b74755",
