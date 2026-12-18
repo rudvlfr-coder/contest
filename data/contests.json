@@ -10782,6 +10782,43 @@
   "updated_at": "2026-11-14T08:28"
  },
  {
+  "id": "2026-60ab32",
+  "title": "Mini Jam 226: Christmas",
+  "official_url": "https://itch.io/jam/mini-jam-226-christmas",
+  "apply_url": null,
+  "organizer": "ZahranW",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-21",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/mini-jam-226-christmas"
+   }
+  ],
+  "created_at": "2026-12-19T00:31",
+  "updated_at": "2026-12-19T00:31"
+ },
+ {
   "id": "2026-a642d2",
   "title": "Secret Santa Jam 2026",
   "official_url": "https://itch.io/jam/secret-santa-2026",
@@ -13008,6 +13045,46 @@
   ],
   "created_at": "2026-12-11T11:13",
   "updated_at": "2026-12-11T11:13"
+ },
+ {
+  "id": "2026-d9b36e",
+  "title": "제3회 컴투스 글로벌 게임개발 공모전",
+  "official_url": "https://contest.com2us.com/gamecontest/guide",
+  "apply_url": null,
+  "organizer": "컴투스",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍"
+  ],
+  "start_date": "2026-12-23",
+  "end_date": "2027-02-25",
+  "prize_text": "1등 2,000만원 / 총상금 5천만원~3천만원",
+  "prize_max_krw": 20000000,
+  "target_text": "일반인, 대학생, 청소년, 기타,  - 게임 제작에 관심 있는 학생 혹은 일반인(만 14세 이상 개인 혹은 10인 이내 팀) * 이미 출시한 작품은 응모 불가(위시리스트 혹은 데모 버전 공개된 작품은 가능) * 게임 분야 사업자 혹은 게임 기업 소속 근로자도 참가 가능(단, 출품작에 대한 저작권 및 기타 필요한 권리를 ",
+  "targets": [
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261218195229_b9e8fd2b.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112947"
+   }
+  ],
+  "created_at": "2026-12-19T00:30",
+  "updated_at": "2026-12-19T00:30"
  },
  {
   "id": "2026-f0066a",
