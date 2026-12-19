@@ -10782,6 +10782,43 @@
   "updated_at": "2026-11-14T08:28"
  },
  {
+  "id": "2026-369e05",
+  "title": "The Pixel Art Challenge #4",
+  "official_url": "https://itch.io/jam/the-pixel-art-challenge-4",
+  "apply_url": null,
+  "organizer": "Erin DJV",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-21",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/the-pixel-art-challenge-4"
+   }
+  ],
+  "created_at": "2026-12-19T10:46",
+  "updated_at": "2026-12-19T10:46"
+ },
+ {
   "id": "2026-60ab32",
   "title": "Mini Jam 226: Christmas",
   "official_url": "https://itch.io/jam/mini-jam-226-christmas",
