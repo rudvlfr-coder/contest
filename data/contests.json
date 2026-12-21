@@ -11268,6 +11268,43 @@
   "updated_at": "2026-12-15T14:56"
  },
  {
+  "id": "2026-563cf3",
+  "title": "Micro Jam 072: Constellations ($350+ Prizes)",
+  "official_url": "https://itch.io/jam/micro-jam-072",
+  "apply_url": null,
+  "organizer": "tommy",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-26",
+  "end_date": "2026-12-28",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/micro-jam-072"
+   }
+  ],
+  "created_at": "2026-12-21T10:40",
+  "updated_at": "2026-12-21T10:40"
+ },
+ {
   "id": "2026-858707",
   "title": "종로구의회 홍보캐릭터 공모전",
   "official_url": "https://council.jongno.go.kr/council/bbs/BBSMSTR_000000000523/view.do?nttId=247533&menuNo=400037&pageIndex=1",
@@ -12306,7 +12343,10 @@
   "categories": [
    "웹소설"
   ],
-  "subcategories": [],
+  "subcategories": [
+   "기획",
+   "AI"
+  ],
   "start_date": "2026-12-11",
   "end_date": "2027-01-15",
   "prize_text": "총상금 다양한 혜택",
@@ -12316,7 +12356,9 @@
    "middle",
    "high",
    "univ",
-   "general"
+   "general",
+   "elementary",
+   "grad"
   ],
   "student_eligible": "yes",
   "region": "domestic",
@@ -12329,10 +12371,14 @@
    {
     "site": "wevity",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112840"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612130006"
    }
   ],
   "created_at": "2026-12-11T20:50",
-  "updated_at": "2026-12-11T20:50"
+  "updated_at": "2026-12-21T10:39"
  },
  {
   "id": "2027-980f44",

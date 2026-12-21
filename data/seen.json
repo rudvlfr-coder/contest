@@ -3930,5 +3930,17 @@
  "https://itch.io/jam/bob-game-jam-2026": {
   "relevant": true,
   "id": "2026-2deb8b"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612130006": {
+  "relevant": true,
+  "id": "2026-77ddfc"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612130008": {
+  "relevant": false,
+  "title": "AI 온이음 DREAM 챌린지 - AI 경진대회"
+ },
+ "https://itch.io/jam/micro-jam-072": {
+  "relevant": true,
+  "id": "2026-563cf3"
  }
 }
