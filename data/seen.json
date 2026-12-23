@@ -3970,5 +3970,17 @@
  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612160007": {
   "relevant": false,
   "title": "2026학년도 JST공유대학 드림업(Dream-Up) 기업분석 & 창업아이디어 경진대회"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230020": {
+  "relevant": false,
+  "title": "청년 예술가 도전 프로젝트 BOOST 100"
+ },
+ "https://itch.io/jam/play-talk-jam": {
+  "relevant": true,
+  "id": "2026-177970"
+ },
+ "https://itch.io/jam/unremarkable-game-jam-3": {
+  "relevant": true,
+  "id": "2026-346b11"
  }
 }

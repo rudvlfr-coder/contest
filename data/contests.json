@@ -11268,6 +11268,43 @@
   "updated_at": "2026-12-15T14:56"
  },
  {
+  "id": "2026-177970",
+  "title": "Jingle to New Year: Play & Talk Jam",
+  "official_url": "https://itch.io/jam/play-talk-jam",
+  "apply_url": null,
+  "organizer": "IN SECRET",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2026-12-28",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/play-talk-jam"
+   }
+  ],
+  "created_at": "2026-12-24T01:09",
+  "updated_at": "2026-12-24T01:09"
+ },
+ {
   "id": "2026-563cf3",
   "title": "Micro Jam 072: Constellations ($350+ Prizes)",
   "official_url": "https://itch.io/jam/micro-jam-072",
@@ -12252,6 +12289,43 @@
   ],
   "created_at": "2026-12-18T00:30",
   "updated_at": "2026-12-18T00:30"
+ },
+ {
+  "id": "2026-346b11",
+  "title": "$40 Unremarkable Game Jam 3",
+  "official_url": "https://itch.io/jam/unremarkable-game-jam-3",
+  "apply_url": null,
+  "organizer": "Unremarkable1",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2026-12-27",
+  "end_date": "2027-01-10",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/unremarkable-game-jam-3"
+   }
+  ],
+  "created_at": "2026-12-24T01:09",
+  "updated_at": "2026-12-24T01:09"
  },
  {
   "id": "2026-725b93",
