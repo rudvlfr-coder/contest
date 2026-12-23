@@ -3954,5 +3954,21 @@
  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612220004": {
   "relevant": false,
   "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220029": {
+  "relevant": true,
+  "id": "2026-136826"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160027": {
+  "relevant": false,
+  "title": "'학교야, 반가워!' 우리 아이 초등학교 첫걸음 수기 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160010": {
+  "relevant": false,
+  "title": "파워그래핀동전패치 단상자 디자인 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612160007": {
+  "relevant": false,
+  "title": "2026학년도 JST공유대학 드림업(Dream-Up) 기업분석 & 창업아이디어 경진대회"
  }
 }

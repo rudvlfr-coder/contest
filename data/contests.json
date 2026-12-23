@@ -11458,6 +11458,45 @@
   "updated_at": "2026-12-02T15:22"
  },
  {
+  "id": "2026-136826",
+  "title": "함께 쓰는 기후 웹소설 「소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다」",
+  "official_url": "http://earth-event-2026-mbv4.vercel.app/",
+  "apply_url": "https://earth-event-2026-mbv4.vercel.app/",
+  "organizer": "환경재단",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [
+   "AI"
+  ],
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-31",
+  "prize_text": "상금(총상금 : 20만원 / 1위 : 10만원)",
+  "prize_max_krw": 200000,
+  "target_text": "고등학생, 대학생, 대학원생, 일반인, 외국인",
+  "targets": [
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612221635309639979.png",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220029"
+   }
+  ],
+  "created_at": "2026-12-23T11:59",
+  "updated_at": "2026-12-23T11:59"
+ },
+ {
   "id": "2026-23cd88",
   "title": "실상문학 신인문학상 작품 모집",
   "official_url": "http://cafe.naver.com/sealiterature",
