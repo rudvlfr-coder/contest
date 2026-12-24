@@ -12328,6 +12328,40 @@
   "updated_at": "2026-12-24T01:09"
  },
  {
+  "id": "2026-4f884f",
+  "title": "2027 RE:SSO 스토리 공모전",
+  "official_url": "http://ressothundergo02pre.vercel.app/",
+  "apply_url": null,
+  "organizer": "RE:SSO",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [
+   "AI"
+  ],
+  "start_date": "2026-12-18",
+  "end_date": "2027-01-10",
+  "prize_text": "상금+상품(총상금 : 180만원 / 1위 : 100만원 / 1:1 나다움 설계 코스)",
+  "prize_max_krw": 1800000,
+  "target_text": "해당자 ▶ ( 2002~2008년생 / 서울·경기 거주 )",
+  "targets": [],
+  "student_eligible": "unknown",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/category_01_학습문예_콘테스트코리아 - 대한민국 누구나 함께하는 대회정보 포털.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612170005"
+   }
+  ],
+  "created_at": "2026-12-24T11:58",
+  "updated_at": "2026-12-24T11:58"
+ },
+ {
   "id": "2026-725b93",
   "title": "제1회 ALONA 웹소설 공모전",
   "official_url": "https://wealona.com/#/contest",
@@ -12565,6 +12599,43 @@
   ],
   "created_at": "2026-12-01T20:17",
   "updated_at": "2026-12-01T20:17"
+ },
+ {
+  "id": "2027-a6ce02",
+  "title": "VibeGame — AI Game Jam #1",
+  "official_url": "https://itch.io/jam/vibegame-ai-game-jam-1",
+  "apply_url": null,
+  "organizer": "Vibe_On",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2027-01-15",
+  "end_date": "2027-01-18",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/vibegame-ai-game-jam-1"
+   }
+  ],
+  "created_at": "2026-12-24T11:58",
+  "updated_at": "2026-12-24T11:58"
  },
  {
   "id": "2027-d291be",

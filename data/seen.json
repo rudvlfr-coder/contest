@@ -3982,5 +3982,25 @@
  "https://itch.io/jam/unremarkable-game-jam-3": {
   "relevant": true,
   "id": "2026-346b11"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612170005": {
+  "relevant": true,
+  "id": "2026-4f884f"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220009": {
+  "relevant": false,
+  "title": "'인간관계 유통기한' 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612170007": {
+  "relevant": false,
+  "title": "나는 이렇게 공부했다! 회계·세법 비밀 노트 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612220042": {
+  "relevant": false,
+  "title": "CAU AI 창업 해커톤"
+ },
+ "https://itch.io/jam/vibegame-ai-game-jam-1": {
+  "relevant": true,
+  "id": "2027-a6ce02"
  }
 }
