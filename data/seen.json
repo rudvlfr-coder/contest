@@ -4002,5 +4002,41 @@
  "https://itch.io/jam/vibegame-ai-game-jam-1": {
   "relevant": true,
   "id": "2027-a6ce02"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113045": {
+  "relevant": true,
+  "id": "2026-1f031f"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113089": {
+  "relevant": true,
+  "id": "2026-238f03"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113044": {
+  "relevant": true,
+  "id": "2026-9261f6"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113041": {
+  "relevant": true,
+  "id": "2026-f7c913"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240020": {
+  "relevant": false,
+  "title": "2027 제11회 ACO 아시아창의력올림피아드"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240021": {
+  "relevant": false,
+  "title": "제1회 GSC 글로벌영어말하기대회 참가자 모집 (유치부, 초등, 중고등, 대학, 일반)"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240030": {
+  "relevant": false,
+  "title": "2027 전국 영어말하기대회 (WEC English Speech Contest)"
+ },
+ "https://itch.io/jam/december-game-festival-2026": {
+  "relevant": true,
+  "id": "2026-684d24"
+ },
+ "https://itch.io/jam/wmj2026": {
+  "relevant": true,
+  "id": "2027-86beb8"
  }
 }
