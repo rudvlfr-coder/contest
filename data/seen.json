@@ -4038,5 +4038,17 @@
  "https://itch.io/jam/wmj2026": {
   "relevant": true,
   "id": "2027-86beb8"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612210044": {
+  "relevant": false,
+  "title": "제1회 포천백운계곡 동장군축제 전국어린이 그림대회 공모전"
+ },
+ "https://itch.io/jam/beginners-jam-winter-2026": {
+  "relevant": true,
+  "id": "2026-a1ea1d"
+ },
+ "https://itch.io/jam/club-club-jam-jam-2": {
+  "relevant": true,
+  "id": "2027-7f17f7"
  }
 }
