@@ -13645,6 +13645,44 @@
   "updated_at": "2026-12-25T01:00"
  },
  {
+  "id": "2026-802b54",
+  "title": "학산문화사 제4회 장르불문 웹툰 공모전",
+  "official_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612240007",
+  "apply_url": null,
+  "organizer": "(주)학산문화사",
+  "categories": [
+   "웹툰"
+  ],
+  "subcategories": [
+   "AI"
+  ],
+  "start_date": "2026-12-28",
+  "end_date": "2027-02-26",
+  "prize_text": "없음",
+  "prize_max_krw": null,
+  "target_text": "대학생, 대학원생, 일반인",
+  "targets": [
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612241145436375593.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612240007"
+   }
+  ],
+  "created_at": "2026-12-28T00:48",
+  "updated_at": "2026-12-28T00:48"
+ },
+ {
   "id": "2026-f0066a",
   "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
   "official_url": "https://blog.boribook.com/blogs/1001",
