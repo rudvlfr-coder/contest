@@ -4058,5 +4058,25 @@
  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612240007": {
   "relevant": true,
   "id": "2026-802b54"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612200002": {
+  "relevant": false,
+  "title": "네덜란드인 박연 조선 도착 400주년 기념 로고 디자인 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612190012": {
+  "relevant": false,
+  "title": "[갤러리티] 2027 상반기 전시작가 공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612190008": {
+  "relevant": false,
+  "title": "NPU Physical AI Challenge 2027"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612270001": {
+  "relevant": false,
+  "title": "제1회 AI 문해력 경진대회"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240031": {
+  "relevant": false,
+  "title": "2027 WEC 영어말하기대회 대전"
  }
 }
