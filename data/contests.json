@@ -12249,6 +12249,43 @@
   "updated_at": "2026-12-27T00:26"
  },
  {
+  "id": "2027-6fca72",
+  "title": "EdenSpark Game Jam #5",
+  "official_url": "https://itch.io/jam/edenspark-game-jam-5",
+  "apply_url": null,
+  "organizer": "EdenSpark",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": null,
+  "end_date": "2027-01-04",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/edenspark-game-jam-5"
+   }
+  ],
+  "created_at": "2026-12-30T01:54",
+  "updated_at": "2026-12-30T01:54"
+ },
+ {
   "id": "2026-19e674",
   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
   "official_url": "https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05",
@@ -12745,6 +12782,45 @@
   ],
   "created_at": "2026-12-11T20:50",
   "updated_at": "2026-12-21T10:39"
+ },
+ {
+  "id": "2026-7d3f6a",
+  "title": "주한이스라엘대사관 마스코트 캐릭터 공모전",
+  "official_url": "https://blog.naver.com/embisrael/224515806036",
+  "apply_url": null,
+  "organizer": "주한이스라엘대사관",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "원화"
+  ],
+  "start_date": "2026-12-15",
+  "end_date": "2027-01-15",
+  "prize_text": "1등 70만 원 상당 문화상품권 / 총상금 1천만원이하",
+  "prize_max_krw": 700000,
+  "target_text": "제한없음,  - 대한민국 국민 누구나 (개인 또는 3인 이내 팀) - 중·고등학생 및 대학생은 심사 시 가산점 부여 (학생증 또는 재학증명서 제출 시) ※ 팀은 팀원 전원이 학생일 때 가산점을 받습니다. ■ 접수 기간: 2026. 12. 15.(화) ~ 2027. 1. 15.(금) 23:59 (이",
+  "targets": [
+   "middle",
+   "high",
+   "univ",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261229220635_47a1c736.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113098"
+   }
+  ],
+  "created_at": "2026-12-30T01:53",
+  "updated_at": "2026-12-30T01:53"
  },
  {
   "id": "2027-980f44",
@@ -13338,10 +13414,14 @@
    {
     "site": "contestkorea",
     "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611230006"
+   },
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113145"
    }
   ],
   "created_at": "2026-11-30T12:10",
-  "updated_at": "2026-12-01T20:18"
+  "updated_at": "2026-12-30T01:53"
  },
  {
   "id": "2027-60833d",
