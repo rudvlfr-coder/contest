@@ -86,6 +86,11 @@ def run(sites: list[str] | None = None, limit: int | None = None) -> list[dict]:
             try:
                 for item in collector.list_items(client):
                     stats["listed"] += 1
+                    # 예전 규칙으로 '관련 없음' 처리됐지만 지금 규칙으로는 제목만 봐도 관련 있는 건 다시 판단한다
+                    prev = seen.get(item.url)
+                    if prev is not None and not prev.get("relevant") and classify(item.title).relevant:
+                        del seen[item.url]
+                        stats["rechecked"] = stats.get("rechecked", 0) + 1
                     if item.url in seen:
                         stats["already_seen"] += 1
                         # 목록에 포스터가 있는 사이트(itch.io)는 예전에 수집한 건의 포스터를 여기서 채운다

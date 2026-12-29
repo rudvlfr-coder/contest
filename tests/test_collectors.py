@@ -114,6 +114,10 @@ def test_classify():
     assert {"프로그래밍", "AI"} <= set(r.subcategories)
     assert classify("제18회 전국초등학생 웹툰공모전").categories == ["웹툰"]
     assert not classify("동작구 관내 공원 시설명칭 공모").relevant
+    # 네이밍이 들어 있어도 제목에 웹툰·캐릭터 등 분야 단어가 있으면 수집
+    r = classify("(18만원-돈의 설계자 시즌1) 웹툰 캐릭터 & 네이밍 공모전")
+    assert r.relevant and "웹툰" in r.categories
+    assert not classify("2026 우리 마을 브랜드 네이밍 공모전").relevant
     assert not classify("2026 대경권 캠퍼스 IR 챔피언십 (창업 공모전)").relevant
     assert not classify("[수상자 발표] 2026 웹툰 공모전").relevant
     assert not classify("[초록우산] 동광 제121권 제2호 투고 논문 모집").relevant

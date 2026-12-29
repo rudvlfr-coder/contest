@@ -304,7 +304,8 @@ def _keywords(rows: list[dict], data: SheetData) -> None:
     base = config.keywords()
     kw = {"categories": {k: [] for k in base["categories"]},
           "subcategories": {k: [] for k in base["subcategories"]},
-          "exclude_title": [], "universities": [], "univ_subjects": [], "competitors": []}
+          "exclude_title": [], "universities": [], "univ_subjects": [], "competitors": [],
+          "exclude_title_unless_category": list(base.get("exclude_title_unless_category", []))}
     for n, row in enumerate(rows, start=2):
         kind, name, words = row.get("종류", ""), row.get("이름", ""), _split(row.get("키워드", ""))
         if kind == "구분" and name in kw["categories"]:

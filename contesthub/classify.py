@@ -86,6 +86,13 @@ def classify(title: str, body: str = "", organizer: str | None = None) -> Classi
         if word.lower() in t:
             result.excluded = f"제외 키워드: {word}"
             return result
+    # 네이밍·슬로건·사진 공모 등은 제목에 웹툰·웹소설·게임 분야 단어가 함께 있으면 제외하지 않는다
+    title_has_category = any(_hits(t, words) for words in kw["categories"].values())
+    if not title_has_category:
+        for word in kw.get("exclude_title_unless_category", []):
+            if word.lower() in t:
+                result.excluded = f"제외 키워드: {word}"
+                return result
 
     for cat, words in kw["categories"].items():
         score = _hits(t, words) * TITLE_WEIGHT + min(_hits(b, words), 2) * BODY_WEIGHT
