@@ -13344,6 +13344,43 @@
   "updated_at": "2026-12-01T20:18"
  },
  {
+  "id": "2027-60833d",
+  "title": "Slapjam #5: Monthly AI Game Jam (48-hour game hackathon)",
+  "official_url": "https://itch.io/jam/slapjam-ai-5",
+  "apply_url": null,
+  "organizer": "slapjam, tommy, Arashi",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2027-01-30",
+  "end_date": "2027-02-01",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/slapjam-ai-5"
+   }
+  ],
+  "created_at": "2026-12-29T13:28",
+  "updated_at": "2026-12-29T13:28"
+ },
+ {
   "id": "2027-6fb2a1",
   "title": "Public Domain Illustration Pack Jam",
   "official_url": "https://itch.io/jam/public-domain-illustration-jam",
@@ -13416,6 +13453,46 @@
   ],
   "created_at": "2026-10-25T16:33",
   "updated_at": "2026-10-25T16:33"
+ },
+ {
+  "id": "2027-0a2357",
+  "title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈",
+  "official_url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113127",
+  "apply_url": null,
+  "organizer": "세계책나라축제위원회",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "원화"
+  ],
+  "start_date": "2027-01-01",
+  "end_date": "2027-02-12",
+  "prize_text": "총상금 다양한 혜택",
+  "prize_max_krw": null,
+  "target_text": "일반인, 대학생, 기타,  : 국내 거주중인 신인 작가 또는 예비 작가 * 그림책 출판 경력 무관, 출판 경험이 있는 경우 2권 미만, 대학생(대학원생) 지원 가능 ■ 출품 조건 - 응모 부분 : 그림책 일러스트레이션 - 출품 규정 : 1편 당 5매 제출 필수 - 출품료 : 없음 - 출품 방법 1) 참가자 정보",
+  "targets": [
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261229093339_71b500bd.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "학원·아카데미 관련 — 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113127"
+   }
+  ],
+  "created_at": "2026-12-29T13:27",
+  "updated_at": "2026-12-29T13:27"
  },
  {
   "id": "2026-7ac627",
@@ -13602,6 +13679,49 @@
   ],
   "created_at": "2026-12-11T11:13",
   "updated_at": "2026-12-11T11:13"
+ },
+ {
+  "id": "2026-569651",
+  "title": "(18만원-돈의 설계자 시즌1) 웹툰 캐릭터 & 네이밍 공모전",
+  "official_url": "http://slssp.co.kr/contest",
+  "apply_url": "https://slssp.co.kr/login?next=%2Fapply",
+  "organizer": "(주) 스페이스피플",
+  "categories": [
+   "웹툰",
+   "게임"
+  ],
+  "subcategories": [
+   "원화",
+   "AI"
+  ],
+  "start_date": "2026-12-14",
+  "end_date": "2027-02-25",
+  "prize_text": "상금(총상금 : 2,000만원 / 1위 : 1,000만원)",
+  "prize_max_krw": 20000000,
+  "target_text": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인",
+  "targets": [
+   "elementary",
+   "middle",
+   "high",
+   "univ",
+   "grad",
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.contestkorea.com/admincenter/files/meet/202612111418503206892.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110018"
+   }
+  ],
+  "created_at": "2026-12-29T13:27",
+  "updated_at": "2026-12-29T13:27"
  },
  {
   "id": "2026-d9b36e",
