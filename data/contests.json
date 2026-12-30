@@ -12793,7 +12793,9 @@
    "게임"
   ],
   "subcategories": [
-   "원화"
+   "원화",
+   "기획",
+   "AI"
   ],
   "start_date": "2026-12-15",
   "end_date": "2027-01-15",
@@ -12817,10 +12819,14 @@
    {
     "site": "wevity",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113098"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612220019"
    }
   ],
   "created_at": "2026-12-30T01:53",
-  "updated_at": "2026-12-30T01:53"
+  "updated_at": "2026-12-30T12:07"
  },
  {
   "id": "2027-980f44",
@@ -12894,6 +12900,43 @@
   ],
   "created_at": "2026-12-01T20:17",
   "updated_at": "2026-12-01T20:17"
+ },
+ {
+  "id": "2027-ade9af",
+  "title": "$100 in Prizes | Forbidden Finds Jam #1: Fighting Games",
+  "official_url": "https://itch.io/jam/forbidden-finds-fighting-games",
+  "apply_url": null,
+  "organizer": "Forbidden Fruit Productions",
+  "categories": [
+   "게임"
+  ],
+  "subcategories": [
+   "프로그래밍",
+   "대회"
+  ],
+  "start_date": "2027-01-03",
+  "end_date": "2027-01-17",
+  "prize_text": null,
+  "prize_max_krw": null,
+  "target_text": "누구나 (온라인, 해외 게임잼)",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "overseas",
+  "summary": null,
+  "poster_url": "",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/forbidden-finds-fighting-games"
+   }
+  ],
+  "created_at": "2026-12-30T12:07",
+  "updated_at": "2026-12-30T12:07"
  },
  {
   "id": "2027-a6ce02",

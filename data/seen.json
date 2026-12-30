@@ -4138,5 +4138,17 @@
  "https://itch.io/jam/edenspark-game-jam-5": {
   "relevant": true,
   "id": "2027-6fca72"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612220019": {
+  "relevant": true,
+  "id": "2026-7d3f6a"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612220008": {
+  "relevant": false,
+  "title": "탄소공(Zero)감(減) 비법 공모"
+ },
+ "https://itch.io/jam/forbidden-finds-fighting-games": {
+  "relevant": true,
+  "id": "2027-ade9af"
  }
 }
