@@ -4150,5 +4150,25 @@
  "https://itch.io/jam/forbidden-finds-fighting-games": {
   "relevant": true,
   "id": "2027-ade9af"
+ },
+ "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113174": {
+  "relevant": false,
+  "title": "국밥도 명징하게 직조될 수 있다 - 잇업 음식평 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612230041": {
+  "relevant": false,
+  "title": "2026 교육박물관 특별기획전 연계 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230041": {
+  "relevant": false,
+  "title": "2026 교육박물관 특별기획전 연계 공모전"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290038": {
+  "relevant": false,
+  "title": "2027 아이테르 미술전시 공모"
+ },
+ "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612290035": {
+  "relevant": false,
+  "title": "[토마토들] 자소서 꾸미기 공모전"
  }
 }
