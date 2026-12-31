@@ -12970,10 +12970,14 @@
    {
     "site": "itchio",
     "url": "https://itch.io/jam/vibegame-ai-game-jam-1"
+   },
+   {
+    "site": "itchio",
+    "url": "https://itch.io/jam/aigamejam"
    }
   ],
   "created_at": "2026-12-24T11:58",
-  "updated_at": "2026-12-24T11:58"
+  "updated_at": "2027-01-01T01:55"
  },
  {
   "id": "2027-d291be",
@@ -13587,7 +13591,8 @@
    "게임"
   ],
   "subcategories": [
-   "원화"
+   "원화",
+   "AI"
   ],
   "start_date": "2027-01-01",
   "end_date": "2027-02-12",
@@ -13612,10 +13617,48 @@
    {
     "site": "wevity",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113127"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290001"
    }
   ],
   "created_at": "2026-12-29T13:27",
-  "updated_at": "2026-12-29T13:27"
+  "updated_at": "2027-01-01T01:54"
+ },
+ {
+  "id": "2027-379bce",
+  "title": "제1회 송송책방 페이지 만화 공모전",
+  "official_url": "https://www.instagram.com/songsongbooks/p/Dhe4Mlxj7r9",
+  "apply_url": null,
+  "organizer": "송송책방",
+  "categories": [
+   "웹툰"
+  ],
+  "subcategories": [],
+  "start_date": "2027-01-01",
+  "end_date": "2027-02-14",
+  "prize_text": "1등 500만원 / 총상금 1천만원이하",
+  "prize_max_krw": 5000000,
+  "target_text": "제한없음",
+  "targets": [
+   "general"
+  ],
+  "student_eligible": "yes",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261231184103_f562c8e5.jpg",
+  "needs_review": false,
+  "review_reasons": [],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113141"
+   }
+  ],
+  "created_at": "2027-01-01T01:53",
+  "updated_at": "2027-01-01T01:53"
  },
  {
   "id": "2026-7ac627",
@@ -14049,7 +14092,9 @@
    "게임"
   ],
   "subcategories": [
-   "기타"
+   "기타",
+   "기획",
+   "AI"
   ],
   "start_date": "2027-01-01",
   "end_date": "2027-02-28",
@@ -14057,7 +14102,12 @@
   "prize_max_krw": 2000000,
   "target_text": "제한없음,  - 보드게임을 만들어 본 경험이 있는 개인 또는 팀 - 정식 출시 및 수상 경력 무관 - 복수 작품 출품 가능 ■ 모집 기간 - 2027년 1월 1일 ~ 2월 28일 23:59까지 ■ 지원 방법 - 참가 신청서, 게임 기획안 및 규칙서 이메일 제출 후 실물 프로토타입 제출 - 접수 이",
   "targets": [
-   "general"
+   "general",
+   "elementary",
+   "middle",
+   "high",
+   "univ",
+   "grad"
   ],
   "student_eligible": "yes",
   "region": "domestic",
@@ -14070,10 +14120,48 @@
    {
     "site": "wevity",
     "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=112650"
+   },
+   {
+    "site": "contestkorea",
+    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612020011"
    }
   ],
   "created_at": "2026-12-01T20:17",
-  "updated_at": "2026-12-01T20:17"
+  "updated_at": "2027-01-01T01:55"
+ },
+ {
+  "id": "2027-a2af90",
+  "title": "제10회 ZA 문학 공모전",
+  "official_url": "https://britg.kr/award/za10/",
+  "apply_url": null,
+  "organizer": "민음인",
+  "categories": [
+   "웹소설"
+  ],
+  "subcategories": [],
+  "start_date": "2027-01-01",
+  "end_date": "2027-02-28",
+  "prize_text": "1등 300만 원(선인세 개념, 중단편 소설의 경우 100만 원) / 총상금 1천만원이하",
+  "prize_max_krw": 3000000,
+  "target_text": null,
+  "targets": [],
+  "student_eligible": "unknown",
+  "region": "domestic",
+  "summary": null,
+  "poster_url": "https://www.wevity.com/upload/contest/20261231201537_6dc786ec.jpg",
+  "needs_review": true,
+  "review_reasons": [
+   "분류 확인 필요"
+  ],
+  "competitor_hits": [],
+  "sources": [
+   {
+    "site": "wevity",
+    "url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&ix=113147"
+   }
+  ],
+  "created_at": "2027-01-01T01:54",
+  "updated_at": "2027-01-01T01:54"
  },
  {
   "id": "2027-9c3b0e",
