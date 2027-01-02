@@ -1,59 +1,6 @@
 [
  {
   "site": "wevity",
-  "started_at": "2026-12-09T06:01:21",
-  "listed": 52,
-  "already_seen": 51,
-  "irrelevant": 1,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-12-09T06:02:00"
- },
- {
-  "site": "contestkorea",
-  "started_at": "2026-12-09T06:02:00",
-  "listed": 112,
-  "already_seen": 112,
-  "irrelevant": 0,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-12-09T06:02:32"
- },
- {
-  "site": "mgood",
-  "started_at": "2026-12-09T06:02:32",
-  "listed": 0,
-  "already_seen": 0,
-  "irrelevant": 0,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [
-   "https://www.mgood.co.kr/contest/21001_contest_list.php?page=1 요청 3회 실패: _ssl.c:994: The handshake operation timed out"
-  ],
-  "finished_at": "2026-12-09T06:04:23"
- },
- {
-  "site": "itchio",
-  "started_at": "2026-12-09T06:04:23",
-  "listed": 26,
-  "already_seen": 26,
-  "irrelevant": 0,
-  "new": 0,
-  "merged": 0,
-  "needs_review": 0,
-  "errors": [],
-  "posters": 0,
-  "finished_at": "2026-12-09T06:04:33"
- },
- {
-  "site": "wevity",
   "started_at": "2026-12-09T16:14:58",
   "listed": 52,
   "already_seen": 52,
@@ -2600,5 +2547,57 @@
   "errors": [],
   "posters": 0,
   "finished_at": "2027-01-02T11:59:43"
+ },
+ {
+  "site": "wevity",
+  "started_at": "2027-01-03T00:55:47",
+  "listed": 48,
+  "already_seen": 48,
+  "irrelevant": 0,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2027-01-03T00:56:20"
+ },
+ {
+  "site": "contestkorea",
+  "started_at": "2027-01-03T00:56:20",
+  "listed": 102,
+  "already_seen": 102,
+  "irrelevant": 0,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2027-01-03T00:56:51"
+ },
+ {
+  "site": "mgood",
+  "started_at": "2027-01-03T00:56:51",
+  "listed": 0,
+  "already_seen": 0,
+  "irrelevant": 0,
+  "new": 0,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2027-01-03T00:57:03"
+ },
+ {
+  "site": "itchio",
+  "started_at": "2027-01-03T00:57:03",
+  "listed": 27,
+  "already_seen": 26,
+  "irrelevant": 0,
+  "new": 1,
+  "merged": 0,
+  "needs_review": 0,
+  "errors": [],
+  "posters": 0,
+  "finished_at": "2027-01-03T00:57:15"
  }
 ]
